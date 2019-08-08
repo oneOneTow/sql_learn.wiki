@@ -7,14 +7,14 @@
 `distint id`去掉重复的id<br>
 ## distint应用
 取同一部门薪资前三的人
-`SELECT P2.Name AS Department,P3.Name AS Employee,P3.Salary AS Salary`
-`FROM Employee AS P3`
-`INNER JOIN Department AS P2`
-`ON P2.Id = P3.DepartmentId `
-`WHERE (`
-    `SELECT COUNT(DISTINCT Salary)`
-    `FROM Employee AS P4`
-    `WHERE P3.DepartmentId = P4.DepartmentId`
-    `AND P4.Salary >= P3.Salary`
-`) <= 3`
-`ORDER BY DepartmentId,Salary DESC`
+`SELECT P2.Name AS Department,P3.Name AS Employee,P3.Salary AS Salary`<br>
+`FROM Employee AS P3`<br>
+`INNER JOIN Department AS P2`<br>
+`ON P2.Id = P3.DepartmentId `<br>
+`WHERE (`<br>
+    `SELECT COUNT(DISTINCT Salary)`<br>
+    `FROM Employee AS P4`<br>
+    `WHERE P3.DepartmentId = P4.DepartmentId`<br>
+    `AND P4.Salary >= P3.Salary`<br>
+`) <= 3`<br>
+`ORDER BY DepartmentId,Salary DESC`<br>
