@@ -1,1 +1,2 @@
 [1.删除重复记录](https://github.com/oneOneTow/sql_learn/wiki/%E4%B8%80%E3%80%81%E5%88%A0%E9%99%A4%E9%87%8D%E5%A4%8D%E8%AE%B0%E5%BD%95)
+[2.oracle命令](https://github.com/oneOneTow/sql_learn/wiki/%E4%BA%8C%E3%80%81oracle%E5%91%BD%E4%BB%A4)
